@@ -2,6 +2,7 @@
 title: Components
 description: Components
 ---
+import {ImageZoom} from "fumadocs-ui/components/image-zoom";
 
 ## Code Block
 
@@ -9,9 +10,56 @@ description: Components
 console.log('Hello World');
 ```
 
+<ImageZoom src={"/img.png"} width={2529} height={1289} alt={"test"} />
+
 ## Cards
 
 <Cards>
   <Card title="Learn more about Next.js" href="https://nextjs.org/docs" />
   <Card title="Learn more about Fumadocs" href="https://fumadocs.dev" />
 </Cards>
+
+## Alert
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+## Warning Alert
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+## Heading
+### This is a H3 Heading
+
+#### This is a H4 Heading
+
+##### This is a H5 Heading
+###### This is a H6 Heading
+## Table
+| Name     | Age | City       |
+|----------|-----|------------|
+| John Doe | 30  | New York   |
+| Jane Doe | 25  | Los Angeles |
+| Sam Smith| 28  | Chicago    |
+## List
+- Item 1
+
+
+    - Subitem 1.1
+    - Subitem 1.2
+- Item 2
+- Item 3
+## Numbered List
+1. First item
+2. Second item
+3. Third item
+## Blockquote
+> This is a blockquote.
+> It can span multiple lines.
+## Image
+![Sample Image](/img.png)
+## Link
+[Visit Next.js](https://nextjs.org)
+## Inline Code
+Here is some inline code: `const x = 10;`
+## Horizontal Rule
+---
+End of the document.
+
